@@ -1,0 +1,18 @@
+RANDOM FOREST - WEDNESDAY
+
+Accuracy : 0.7510
+Balanced Accuracy : 0.5021
+
+Matrice de confusion :
+[[30000     0]
+ [ 9958    42]]
+
+Rapport de classification :
+              precision    recall  f1-score   support
+
+      BENIGN       0.75      1.00      0.86     30000
+      ATTACK       1.00      0.00      0.01     10000
+
+    accuracy                           0.75     40000
+   macro avg       0.88      0.50      0.43     40000
+weighted avg       0.81      0.75      0.65     40000

@@ -1,0 +1,21 @@
+DECISION TREE
+Accuracy: 0.9995
+Balanced Accuracy: 0.9996
+Macro F1-score: 0.9996
+
+              precision    recall  f1-score   support
+
+      BENIGN       1.00      1.00      1.00      9826
+    DoS Hulk       1.00      1.00      1.00      9656
+    PortScan       1.00      1.00      1.00      8218
+ SSH-Patator       1.00      1.00      1.00       644
+
+    accuracy                           1.00     28344
+   macro avg       1.00      1.00      1.00     28344
+weighted avg       1.00      1.00      1.00     28344
+
+Matrice de confusion:
+[[9823    2    1    0]
+ [   7 9645    4    0]
+ [   0    1 8217    0]
+ [   0    0    0  644]]

@@ -1,0 +1,29 @@
+RANDOM FOREST
+              precision    recall  f1-score   support
+
+      BENIGN       1.00      1.00      1.00      6000
+      ATTACK       1.00      1.00      1.00      5180
+
+    accuracy                           1.00     11180
+   macro avg       1.00      1.00      1.00     11180
+weighted avg       1.00      1.00      1.00     11180
+
+ISOLATION FOREST
+              precision    recall  f1-score   support
+
+      BENIGN       0.60      0.98      0.75      6000
+      ATTACK       0.93      0.25      0.39      5180
+
+    accuracy                           0.64     11180
+   macro avg       0.76      0.62      0.57     11180
+weighted avg       0.75      0.64      0.58     11180
+
+HYBRID MODEL
+              precision    recall  f1-score   support
+
+      BENIGN       1.00      0.98      0.99      6000
+      ATTACK       0.98      1.00      0.99      5180
+
+    accuracy                           0.99     11180
+   macro avg       0.99      0.99      0.99     11180
+weighted avg       0.99      0.99      0.99     11180

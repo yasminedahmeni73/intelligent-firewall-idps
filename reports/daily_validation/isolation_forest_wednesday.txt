@@ -1,0 +1,18 @@
+ISOLATION FOREST - WEDNESDAY
+
+Accuracy : 0.8922
+Balanced Accuracy : 0.8073
+
+Matrice de confusion :
+[[29315   685]
+ [ 3626  6374]]
+
+Rapport de classification :
+              precision    recall  f1-score   support
+
+      BENIGN       0.89      0.98      0.93     30000
+      ATTACK       0.90      0.64      0.75     10000
+
+    accuracy                           0.89     40000
+   macro avg       0.90      0.81      0.84     40000
+weighted avg       0.89      0.89      0.89     40000

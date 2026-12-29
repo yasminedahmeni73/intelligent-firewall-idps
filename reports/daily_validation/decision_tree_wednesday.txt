@@ -1,0 +1,18 @@
+DECISION TREE - WEDNESDAY
+
+Accuracy : 0.7509
+Balanced Accuracy : 0.5032
+
+Matrice de confusion :
+[[29955    45]
+ [ 9921    79]]
+
+Rapport de classification :
+              precision    recall  f1-score   support
+
+      BENIGN       0.75      1.00      0.86     30000
+      ATTACK       0.64      0.01      0.02     10000
+
+    accuracy                           0.75     40000
+   macro avg       0.69      0.50      0.44     40000
+weighted avg       0.72      0.75      0.65     40000

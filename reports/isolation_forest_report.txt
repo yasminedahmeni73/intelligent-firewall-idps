@@ -1,0 +1,17 @@
+ISOLATION FOREST
+Accuracy: 0.6035
+Balanced Accuracy: 0.6928
+Macro F1-score: 0.6010
+
+              precision    recall  f1-score   support
+
+      BENIGN       0.47      0.98      0.63      9826
+      ATTACK       0.98      0.40      0.57     18518
+
+    accuracy                           0.60     28344
+   macro avg       0.72      0.69      0.60     28344
+weighted avg       0.80      0.60      0.59     28344
+
+Matrice de confusion:
+[[ 9668   158]
+ [11080  7438]]
