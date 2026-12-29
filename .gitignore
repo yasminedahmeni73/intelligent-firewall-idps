@@ -221,3 +221,43 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Environnement Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset
+dataset/original/*
+dataset/processed/*
+
+# Captures réseau
+*.pcap
+*.pcapng
+
+# Modèles entraînés
+models/*.pkl
+models/*.joblib
+
+# Logs
+logs/*.log
+
+# Résultats volumineux
+results/reports/*
+results/figures/*.png
+
+# Configuration locale
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# Système
+.DS_Store
+Thumbs.db
